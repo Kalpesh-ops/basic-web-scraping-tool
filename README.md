@@ -2,7 +2,7 @@
 
 A user-friendly desktop application built with Python and Tkinter that crawls a single web page, extracts all hyperlinks, and saves a structured breakdown of those links to a local text file.
 
-![Web Crawler Tool](img.png)
+![Web Crawler Tool](readme.png)
 
 ## Overview
 This GUI-based tool lets you enter a URL, fetches the page HTML, parses all anchor tags (<a>), and records for each link:
